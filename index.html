@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="portfolio" data-radius="soft" data-buttons="pill" data-motion="hero-enter">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jayakumar Jayabalan - QA Lead and Test Automation Architect</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/motion/motion.css" as="style">
   <meta name="description" content="Portfolio of Jayakumar Jayabalan, QA Lead and Test Automation Architect with 13+ years experience in financial services, insurance, healthcare, and enterprise applications">
   <meta name="keywords" content="qa lead, test automation, playwright, cypress, selenium, ci/cd, quality engineering, senior specialist">
   <meta property="og:title" content="Jayakumar Jayabalan - QA Lead and Test Automation Architect">
   <meta property="og:description" content="Portfolio of Jayakumar Jayabalan, QA Lead and Test Automation Architect with 13+ years experience">
   <meta property="og:type" content="website">
+  <meta name="page-type" content="portfolio">
+  <meta name="site-kind" content="service">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
@@ -34,7 +38,7 @@
         <div class="header-actions">
           <a href="#case-studies" class="btn btn-primary">View Case Studies</a>
           <!-- PDF download toggled by JavaScript based on file availability -->
-          <a id="resumeDownload" href="resume.pdf" download class="btn btn-secondary" style="display: none;">Download Resume</a>
+          <a id="resumeDownload" href="resume.pdf" download class="btn btn-secondary">Download Resume</a>
           <a href="mailto:jaikumar.j14@gmail.com" class="btn btn-tertiary">Contact Me</a>
         </div>
       </div>
@@ -43,134 +47,138 @@
 
   <main class="site-main">
     <!-- Hero Section -->
-    <section id="hero" class="hero-section">
+    <section id="hero" class="hero-section" data-enter style="height: 100svh;">
       <div class="container">
         <div class="hero-content">
+          <!-- Profile picture placeholder with initials -->
+          <div class="hero-picture">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ctext y='30' text-anchor='middle' font-size='20' fill='%232A4B8C'%3EJJ%3C/text%3E%3C/svg%3E" alt="Jayakumar Jayabalan" class="profile-img">
+          </div>
           <h1 class="hero-headline">QA Lead and Test Automation Architect</h1>
+<span class="hero-fact">13+ years experience</span>
           <p class="hero-subhead">I build test automation frameworks for web, API, and mobile applications, connect them to CI/CD quality gates, and lead QA teams through release delivery.</p>
           <div class="hero-actions">
             <a href="#case-studies" class="btn btn-hero">View Case Studies</a>
-            <a href="resume.pdf" download class="btn btn-hero-secondary">Download Resume</a>
+            <a href="#contact" class="btn btn-hero-secondary">Contact Me</a>
           </div>
-        </div>
-        <div class="hero-badge">
-          <span>Senior Specialist - QA at LTIMindtree</span>
         </div>
       </div>
     </section>
 
     <!-- Case Studies Section -->
-    <section id="case-studies" class="case-studies-section">
+    <section id="case-studies" class="case-studies-section" style="--h: 1;">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Case Studies</h2>
           <p class="section-subhead">Selected projects demonstrating impact across enterprise domains</p>
         </div>
 
-        <!-- Case Study 1: Payments Automation at LTIMindtree -->
-        <article class="case-studyCard" aria-label="Payments automation at LTIMindtree">
-          <div class="case-study-badge">Payments Automation at LTIMindtree</div>
-          <h3 class="case-studyTitle">Cross-Browser & Regression Testing Framework</h3>
-          <p class="case-studyDesc">Designed and implemented Playwright frameworks for cross-browser and regression testing, integrated automated suites into Jenkins and Azure DevOps quality gates.</p>
-          <div class="case-studyMetrics">
-            <div class="metric-item">
-              <span class="metricValue">60%</span>
-              <span class="metricLabel">reduction in manual testing effort</span>
+        <div class="case-studyGrid">
+          <!-- Case Study 1: Payments Automation at LTIMindtree -->
+          <article class="case-studyCard" aria-label="Payments automation at LTIMindtree">
+            <div class="case-study-badge">Payments Automation at LTIMindtree</div>
+            <h3 class="case-studyTitle">Cross-Browser & Regression Testing Framework</h3>
+            <p class="case-studyDesc">Designed and implemented Playwright frameworks for cross-browser and regression testing, integrated automated suites into Jenkins and Azure DevOps quality gates.</p>
+            <div class="case-studyMetrics">
+              <div class="metric-item">
+                <span class="metricValue">60%</span>
+                <span class="metricLabel">reduction in manual testing effort</span>
+              </div>
+              <div class="metric-item">
+                <span class="metricValue">4-6</span>
+                <span class="metricLabel">QA engineers led</span>
+              </div>
             </div>
-            <div class="metric-item">
-              <span class="metricValue">4-6</span>
-              <span class="metricLabel">QA engineers led</span>
+            <ul class="case-studyTools">
+              <li>Playwright</li>
+              <li>Jenkins</li>
+              <li>Azure DevOps</li>
+              <li>CI/CD Quality Gates</li>
+            </ul>
+            <div class="case-studyDiagram">
+              <svg width="100%" height="auto" viewBox="0 0 200 80" preserveAspectRatio="none">
+                <rect width="200" height="8" fill="#2A4B8C" rx="1"/>
+                <rect x="20" y="12" width="60" height="8" fill="#2A4B8C" rx="1"/>
+                <rect x="40" y="24" width="40" height="8" fill="#2A4B8C" rx="1"/>
+                <rect x="60" y="36" width="40" height="8" fill="#2A4B8C" rx="1"/>
+                <text x="100" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">CI Pipeline</text>
+                <text x="160" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">Quality Gate</text>
+              </svg>
+              <p class="diagram-label">Representative CI/CD workflow</p>
             </div>
-          </div>
-          <ul class="case-studyTools">
-            <li>Playwright</li>
-            <li>Jenkins</li>
-            <li>Azure DevOps</li>
-            <li>CI/CD Quality Gates</li>
-          </ul>
-          <div class="case-studyDiagram">
-            <svg width="100%" height="auto" viewBox="0 0 200 80" preserveAspectRatio="none">
-              <rect width="200" height="8" fill="#2A4B8C" rx="1"/>
-              <rect x="20" y="12" width="60" height="8" fill="#2A4B8C" rx="1"/>
-              <rect x="40" y="24" width="40" height="8" fill="#2A4B8C" rx="1"/>
-              <rect x="60" y="36" width="40" height="8" fill="#2A4B8C" rx="1"/>
-              <text x="100" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">CI Pipeline</text>
-              <text x="160" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">Quality Gate</text>
-            </svg>
-            <p class="diagram-label">Representative CI/CD workflow</p>
-          </div>
-        </article>
+          </article>
 
-        <!-- Case Study 2: Automation Framework at Born Group -->
-        <article class="case-studyCard" aria-label="Automation framework at Born Group">
-          <div class="case-study-badge">Automation Framework at Born Group</div>
-          <h3 class="case-studyTitle">Framework from Scratch</h3>
-          <p class="case-studyDesc">Led eight engineers in building an automation framework from scratch, establishing testing standards and processes.</p>
-          <div class="case-studyMetrics">
-            <div class="metric-item">
-              <span class="metricValue">60%</span>
-              <span class="metricLabel">reduction in manual testing effort</span>
+          <!-- Case Study 2: Automation Framework at Born Group -->
+          <article class="case-studyCard" aria-label="Automation framework at Born Group">
+            <div class="case-study-badge">Automation Framework at Born Group</div>
+            <h3 class="case-studyTitle">Automation Framework</h3>
+            <p class="case-studyDesc">Led eight engineers in building an automation framework from scratch, establishing testing standards and processes.</p>
+            <div class="case-studyMetrics">
+              <div class="metric-item">
+                <span class="metricValue">60%</span>
+                <span class="metricLabel">reduction in manual testing effort</span>
+              </div>
+              <div class="metric-item">
+                <span class="metricValue">50%</span>
+                <span class="metricLabel">increase in test coverage</span>
+              </div>
             </div>
-            <div class="metric-item">
-              <span class="metricValue">50%</span>
-              <span class="metricLabel">increase in test coverage</span>
-            </div>
-          </div>
-          <ul class="case-studyTools">
-            <li>Playwright / Cypress</li>
-            <li>TestNG</li>
-            <li>Maven</li>
-            <li>Jira Integration</li>
-          </ul>
-        </article>
+            <ul class="case-studyTools">
+              <li>Playwright / Cypress</li>
+              <li>TestNG</li>
+              <li>Maven</li>
+              <li>Jira Integration</li>
+            </ul>
+          </article>
 
-        <!-- Case Study 3: Mobile Test Automation at Tech Mahindra -->
-        <article class="case-studyCard" aria-label="Mobile test automation at Tech Mahindra">
-          <div class="case-study-badge">Mobile Test Automation at Tech Mahindra</div>
-          <h3 class="case-studyTitle">Keyword-Driven Appium Framework</h3>
-          <p class="case-studyDesc">Built a keyword-driven Appium framework that increased mobile test coverage by 40% across iOS and Android applications.</p>
-          <div class="case-studyMetrics">
-            <div class="metric-item">
-              <span class="metricValue">40%</span>
-              <span class="metricLabel">increase in mobile test coverage</span>
+          <!-- Case Study 3: Mobile Test Automation at Tech Mahindra -->
+          <article class="case-studyCard" aria-label="Mobile test automation at Tech Mahindra">
+            <div class="case-study-badge">Mobile Test Automation at Tech Mahindra</div>
+            <h3 class="case-studyTitle">Keyword-Driven Appium Framework</h3>
+            <p class="case-studyDesc">Built a keyword-driven Appium framework that increased mobile test coverage by 40% across iOS and Android applications.</p>
+            <div class="case-studyMetrics">
+              <div class="metric-item">
+                <span class="metricValue">40%</span>
+                <span class="metricLabel">increase in mobile test coverage</span>
+              </div>
             </div>
-          </div>
-          <ul class="case-studyTools">
-            <li>Appium</li>
-            <li>Java</li>
-            <li>TestNG</li>
-            <li>Keyword-Driven</li>
-          </ul>
-        </article>
+            <ul class="case-studyTools">
+              <li>Appium</li>
+              <li>Java</li>
+              <li>TestNG</li>
+              <li>Keyword-Driven</li>
+            </ul>
+          </article>
 
-        <!-- Case Study 4: Accessibility at Admiral India -->
-        <article class="case-studyCard" aria-label="Accessibility at Admiral India">
-          <div class="case-study-badge">Accessibility at Admiral India</div>
-          <h3 class="case-studyTitle">Axe Integration for WCAG Checks</h3>
-          <p class="case-studyDesc">Integrated Axe into a Playwright automation suite for WCAG accessibility checks across web applications.</p>
-          <div class="case-studyMetrics">
-            <div class="metric-item">
-              <span class="metricLabel">WCAG compliance</span>
+          <!-- Case Study 4: Accessibility at Admiral India -->
+          <article class="case-studyCard" aria-label="Accessibility at Admiral India">
+            <div class="case-study-badge">Accessibility at Admiral India</div>
+            <h3 class="case-studyTitle">Axe Integration for WCAG Checks</h3>
+            <p class="case-studyDesc">Integrated Axe into a Playwright automation suite for WCAG accessibility checks across web applications.</p>
+            <div class="case-studyMetrics">
+              <div class="metric-item">
+                <span class="metricLabel">WCAG compliance</span>
+              </div>
+              <div class="metric-item">
+                <span class="metricLabel">Web & mobile framework work</span>
+              </div>
             </div>
-            <div class="metric-item">
-              <span class="metricLabel">Web & mobile framework work</span>
-            </div>
-          </div>
-          <ul class="case-studyTools">
-            <li>Playwright</li>
-            <li>Axe-core</li>
-            <li>WCAG 2.1</li>
-            <li>Accessibility Testing</li>
-          </ul>
-        </article>
+            <ul class="case-studyTools">
+              <li>Playwright</li>
+              <li>Axe-core</li>
+              <li>WCAG 2.1</li>
+              <li>Accessibility Testing</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience-section">
+    <section id="experience" class="experience-section" style="--h: 1;">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Experience and Skills</h2>
+          <h2 class="section-title">QA Leadership & Test Automation</h2>
           <p class="section-subhead">Reverse-chronological timeline and skill grouping</p>
         </div>
 
@@ -271,16 +279,83 @@
       </div>
     </section>
 
+    <!-- Skills -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subhead">QA Leadership and Test Automation</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">Automation</h3>
+            <ul class="skillList">
+              <li>Playwright (cross-browser, regression)</li>
+              <li>Appium (mobile, keyword-driven)</li>
+              <li>Cypress (frontend testing)</li>
+              <li>Selenium (legacy support)</li>
+            </ul>
+          </div>
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">Languages</h3>
+            <ul class="skillList">
+              <li>JavaScript / TypeScript</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">API & Mobile Testing</h3>
+            <ul class="skillList">
+              <li>REST API validation</li>
+              <li>Postman / Newman</li>
+              <li>Appium framework</li>
+              <li>REST Assured</li>
+            </ul>
+          </div>
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">CI/CD</h3>
+            <ul class="skillList">
+              <li>Jenkins</li>
+              <li>Azure DevOps</li>
+              <li>GitHub Actions</li>
+              <li>GitLab CI</li>
+            </ul>
+          </div>
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">Accessibility & Performance</h3>
+            <ul class="skillList">
+              <li>Axe-core integration</li>
+              <li>WCAG 2.1 compliance</li>
+              <li>Lighthouse audits</li>
+              <li>Performance monitoring</li>
+            </ul>
+          </div>
+          <div class="skillCategory">
+            <h3 class="skillCategoryTitle">QA Leadership</h3>
+            <ul class="skillList">
+              <li>Team leadership (4-8 engineers)</li>
+              <li>Defect density analysis</li>
+              <li>Test coverage tracking</li>
+              <li>Automation ROI measurement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Education -->
     <section class="education-section">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Education</h2>
+          <p class="section-subhead">Formal qualifications and continuous learning</p>
         </div>
         <div class="education-item">
           <h3>Bachelor of Computer Applications (BCA)</h3>
           <p>Degree completed with focus on computer science fundamentals and software engineering principles.</p>
         </div>
+        <a href="mailto:jaikumar.j14@gmail.com" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block;">Contact Me</a>
       </div>
     </section>
   </main>
@@ -324,7 +399,10 @@
           </ul>
         </div>
         <div class="footer-bottom">
-          <p>© 2024 Jayakumar Jayabalan. All rights reserved.</p>
+          <div class="credit">
+            <span>© 2026 Jayakumar Jayabalan</span>
+            <span>All rights reserved</span>
+          </div>
         </div>
       </div>
     </div>

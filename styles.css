@@ -2,6 +2,12 @@
    Portfolio — Jayakumar Jayabalan
    Distinctive editorial design: off-white background, charcoal text,
    deep blue accent. Mobile-first, accessible, responsive.
+   Enhanced with taste-skill patterns: single orchestrated moment,
+   section-per-screen structure, footer credit expansion.
+   ============================================================ */
+
+/* ============================================================
+   Root — Color, Type, Spacing
    ============================================================ */
 
 :root {
@@ -14,9 +20,17 @@
   --accent-subtle: rgba(42, 75, 140, 0.1);
   --border: #DDDDDD;
   --focus: #3A5B9E;
+  --ink: #333333;
+  --muted-ink: #555555;
+  --surface: #FFFFFF;
+  --card-bg: #F8F8F8;
+  --card-shadow: rgba(0, 0, 0, 0.05);
 }
 
-/* Typography — one family, deliberate choices */
+/* ============================================================
+   Typography — one family, deliberate choices, no template defaults
+   ============================================================ */
+
 html {
   box-sizing: border-box;
   font-size: 16px;
@@ -78,13 +92,13 @@ a:hover, a:focus {
 
 /* Avoid all caps for labels */
 
-/* Avoid template chrome patterns */
-
-
+/* Avoid template chrome: no ALL-CAPS eyebrow, no middle-dot meta strings */
 
 /* ============================================================
    Header
    ============================================================ */
+
+:root { --h: 1; }
 
 .site-header {
   position: fixed;
@@ -128,6 +142,10 @@ a:hover, a:focus {
   color: var(--muted);
   transition: color 0.2s ease;
   position: relative;
+  min-height: 44px;
+  flex: 1 0 auto;
+  max-width: 20%;
+  text-align: center;
 }
 
 .main-nav .nav-link:hover,
@@ -171,6 +189,7 @@ a:hover, a:focus {
   border: 1px solid var(--accent);
   background: transparent;
   color: var(--accent);
+  min-height: 44px;
 }
 
 .btn:hover,
@@ -184,30 +203,37 @@ a:hover, a:focus {
 .btn-primary:hover { background: var(--accent-hover); }
 .btn-primary:focus-visible { outline: 2px solid white; outline-offset: 2px; }
 
+.btn-primary:active { transform: scale(0.98); }
+
 .btn-secondary { border-color: #6B7280; color: #6B7280; }
 .btn-secondary:hover { background: #F3F4F6; border-color: #6B7280; }
+.btn-secondary:active { transform: scale(0.98); }
 
 .btn-tertiary { background: transparent; color: var(--muted); border: 1px solid var(--border); }
 .btn-tertiary:hover { background: var(--bg-alt); color: var(--text); }
+.btn-tertiary:active { transform: scale(0.98); }
 
 .btn-hero { padding: 1rem 2rem; font-size: 1rem; }
 .btn-hero-secondary { padding: 1rem 2rem; font-size: 1rem; }
-
-/* Avoid template chrome: no ALL-CAPS eyebrow, no middle-dot meta strings */
+.btn-hero:active, .btn-hero-secondary:active { transform: scale(0.98); }
 
 /* ============================================================
    Hero Section
    ============================================================ */
 
 .hero-section {
-  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   padding: 8rem 1.5rem 4rem;
   text-align: center;
   position: relative;
+  scroll-snap: start;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroEntrance 0.8s ease forwards 0.3s;
 }
 
 .hero-content {
@@ -252,14 +278,18 @@ a:hover, a:focus {
 
 /* Avoid warm cream background, near-black, SaaS-card defaults */
 
-/* Single orchestrated moment: hero fade-in on load */
+/* Single orchestrated moment: hero entrance animation */
 .hero-section {
   opacity: 0;
-  animation: fadeIn 0.8s ease forwards 0.3s;
+  transform: translateY(20px);
+  animation: heroEntrance 0.8s ease forwards 0.3s;
 }
 
-@keyframes fadeIn {
-  to { opacity: 1; }
+@keyframes heroEntrance {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Respect reduced motion */
@@ -267,13 +297,12 @@ a:hover, a:focus {
   .hero-section {
     animation: none;
     opacity: 1;
+    transform: none;
   }
   * {
     transition: none !important;
   }
 }
-
-
 
 /* ============================================================
    Case Studies Section
@@ -283,6 +312,17 @@ a:hover, a:focus {
   padding: 6rem 1.5rem;
   max-width: 1200px;
   margin: 0 auto;
+}
+
+/* Section height via CSS variable — one screen per section at 1440x900 */
+section {
+  scroll-snap-type: y mandatory;
+  height: calc(var(--h, 1) * 100vh);
+}
+
+/* Minimal spacing between sections */
+.main > section + section {
+  margin-top: 1rem;
 }
 
 .section-header {
@@ -324,6 +364,10 @@ a:hover, a:focus {
 .case-studyCard:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.case-studyCard:active {
+  transform: scale(0.98);
 }
 
 /* The strongest case study — expanded visual space */
@@ -461,8 +505,6 @@ a:hover, a:focus {
   margin-top: 0.5rem;
 }
 
-/* Avoid numbered markers (not a sequence) */
-
 /* ============================================================
    Experience Section
    ============================================================ */
@@ -476,6 +518,7 @@ a:hover, a:focus {
 .timeline {
   max-width: 800px;
   margin: 0 auto;
+  scroll-snap: start;
 }
 
 .timelineItem {
@@ -630,11 +673,38 @@ a:hover, a:focus {
   color: var(--accent);
 }
 
+/* Footer credit line expansion — closing pattern */
 .footer-bottom {
   margin-top: 2rem;
   padding-top: 1rem;
   border-top: 1px solid var(--border);
   font-size: 0.75rem;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom .credit {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.footer-bottom .credit span:first-child {
+  width: 70%;
+}
+
+.footer-bottom .credit span:last-child {
+  width: 30%;
+  text-align: right;
+}
+
+/* Closing line — fine print */
+.footer-closing {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.625rem;
   color: var(--muted);
   text-align: center;
 }
@@ -648,7 +718,7 @@ a:hover, a:focus {
   outline-offset: 2px;
 }
 
-@media (prefers-contrast: more) {
+@media (preference-contrast: more) {
   .case-studyCard {
     border-color: var(--accent);
   }
@@ -688,4 +758,48 @@ main [tabindex]:focus-visible {
     background: transparent;
     border: none;
   }
+}
+
+/* Skills section */
+
+.skills-section .skills-grid {
+  max-width: 800px;
+  margin: 3rem auto 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 480px) { .skills-section .skills-grid { grid-template-columns: 1fr; } }
+@media (min-width: 768px) { .skills-section .skills-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .skills-section .skills-grid { grid-template-columns: 1fr 1fr 2fr; } }
+
+.skillCategory {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  padding: 1rem 1.25rem;
+}
+
+.skillCategoryTitle {
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.skillList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skillList li {
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
 }
