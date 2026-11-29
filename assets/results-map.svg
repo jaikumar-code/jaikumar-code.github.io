@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-label="Automated testing delivery coverage">
+  <rect width="800" height="180" fill="#102735"/>
+  <g fill="#65c7dc">
+    <rect x="80" y="40" width="110" height="100"/><rect x="250" y="70" width="110" height="70"/>
+    <rect x="420" y="55" width="110" height="85"/><rect x="590" y="25" width="110" height="115"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#fff" text-anchor="middle">
+    <text x="135" y="155">Manual</text><text x="305" y="155">Coverage</text>
+    <text x="475" y="155">Mobile</text><text x="645" y="155">Cases</text>
+  </g>
+</svg>

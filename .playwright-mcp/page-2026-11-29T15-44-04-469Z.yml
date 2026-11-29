@@ -1,0 +1,251 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - link "Jayakumar Jayabalan home" [ref=e5] [cursor=pointer]:
+        - /url: "#main"
+        - generic [aria-hidden] [ref=e6]: J
+        - generic [ref=e7]: Jayakumar Jayabalan
+      - navigation "Main navigation" [ref=e8]:
+        - link "About" [ref=e9] [cursor=pointer]:
+          - /url: "#about"
+        - link "Expertise" [ref=e10] [cursor=pointer]:
+          - /url: "#expertise"
+        - link "Work" [ref=e11] [cursor=pointer]:
+          - /url: "#work"
+        - link "Contact" [ref=e12] [cursor=pointer]:
+          - /url: "#contact"
+      - link "Let’s talk" [ref=e13] [cursor=pointer]:
+        - /url: mailto:jaikumar.j14@gmail.com?subject=QA%20automation%20discussion
+        - text: Let’s talk
+        - generic [aria-hidden] [ref=e14]: ↗
+    - main [ref=e15]:
+      - region "Jayakumar Jayabalan" [ref=e16]:
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: Quality engineering · Chennai, India
+          - heading "Jayakumar Jayabalan" [level=1] [ref=e20]: JayakumarJayabalan
+          - heading "QA Automation Engineer" [level=2] [ref=e21]
+          - paragraph [ref=e22]: I build test systems for web, API, and mobile products, and bring quality checks into the delivery process.
+          - generic [ref=e23]:
+            - link "Contact me" [ref=e24] [cursor=pointer]:
+              - /url: mailto:jaikumar.j14@gmail.com?subject=QA%20automation%20discussion
+              - text: Contact me
+              - generic [aria-hidden] [ref=e25]: ↗
+            - link "LinkedIn profile" [ref=e26] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/jaikumarj/
+              - text: LinkedIn profile ↗
+          - generic [ref=e27]:
+            - strong [ref=e28]: 13+
+            - generic [ref=e29]: years in quality assuranceand test automation
+        - generic [ref=e30]:
+          - img "Portrait of Jayakumar Jayabalan" [ref=e32]
+          - generic [ref=e35]: Quality, built into every release
+      - region "Engineering quality at every layer." [ref=e36]:
+        - generic [ref=e37]:
+          - heading "Engineering quality at every layer." [level=2] [ref=e39]: Engineering qualityat every layer.
+          - paragraph [ref=e40]: From test strategy to CI pipelines, I help teams find issues earlier and ship with confidence.
+        - generic [ref=e41]:
+          - article [ref=e42]:
+            - heading "Test automation" [level=3] [ref=e47]
+            - paragraph [ref=e48]: Maintainable browser and mobile test frameworks built around real user journeys.
+            - generic [ref=e49]:
+              - generic [ref=e50]: Playwright
+              - generic [ref=e51]: Selenium
+              - generic [ref=e52]: Appium
+          - article [ref=e53]:
+            - generic [aria-hidden] [ref=e54]: < / >
+            - heading "API quality" [level=3] [ref=e55]
+            - paragraph [ref=e56]: Service-level checks for REST and SOAP APIs, from reusable requests to regression coverage.
+            - generic [ref=e57]:
+              - generic [ref=e58]: Postman
+              - generic [ref=e59]: Rest Assured
+          - article [ref=e60]:
+            - heading "Mobile testing" [level=3] [ref=e63]
+            - paragraph [ref=e64]: Automated coverage for native and hybrid applications on iOS and Android.
+            - generic [ref=e65]:
+              - generic [ref=e66]: Appium
+              - generic [ref=e67]: iOS
+              - generic [ref=e68]: Android
+          - article [ref=e69]:
+            - heading "Release confidence" [level=3] [ref=e74]
+            - paragraph [ref=e75]: CI/CD test runs and quality gates that give teams useful feedback before release.
+            - generic [ref=e76]:
+              - generic [ref=e77]: Jenkins
+              - generic [ref=e78]: GitHub Actions
+              - generic [ref=e79]: Azure DevOps
+      - region "Testing systems that do the work." [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - paragraph [ref=e83]: 02 / Selected work
+            - heading "Testing systems that do the work." [level=2] [ref=e84]: Testing systemsthat do the work.
+          - paragraph [ref=e85]: A look at the frameworks, checks, and delivery workflows I work with.
+        - generic [ref=e86]:
+          - article [ref=e87]:
+            - generic [aria-hidden] [ref=e88]:
+              - generic [ref=e89]: browser tests
+              - generic [ref=e100]:
+                - text: Test run
+                - generic [ref=e103]: ✓ User signs in
+                - generic [ref=e104]: ✓ Order is confirmed
+                - generic [ref=e105]: ✓ Account details load
+            - generic [ref=e106]:
+              - generic [ref=e107]: WEB AUTOMATION
+              - heading "Playwright framework" [level=3] [ref=e109]
+              - paragraph [ref=e110]: Page objects, reusable test data, and CI integration for repeatable browser coverage.
+              - generic [ref=e111]:
+                - generic [ref=e112]: Playwright
+                - generic [ref=e113]: TypeScript
+          - article [ref=e114]:
+            - generic [aria-hidden] [ref=e115]:
+              - generic [ref=e116]: request collection
+              - generic [ref=e121]:
+                - generic [ref=e122]: GET
+                - generic [ref=e123]: /api/v1/accounts
+                - generic [ref=e124]: Send
+              - generic [ref=e125]:
+                - generic [ref=e126]: Response
+                - generic [ref=e127]: 200 OK
+              - generic [ref=e128]: "{ \"status\": \"active\", \"account\": { … } }"
+              - generic [ref=e129]:
+                - generic [ref=e130]: Body
+                - generic [ref=e131]: Headers
+                - generic [ref=e132]: Tests
+            - generic [ref=e133]:
+              - generic [ref=e134]: API TESTING
+              - heading "Service test coverage" [level=3] [ref=e136]
+              - paragraph [ref=e137]: Reusable REST and SOAP checks for response behavior, data, and regression scenarios.
+              - generic [ref=e138]:
+                - generic [ref=e139]: Postman
+                - generic [ref=e140]: Rest Assured
+          - article [ref=e141]:
+            - generic [aria-hidden] [ref=e142]:
+              - generic [ref=e143]: My account
+              - generic [ref=e163]:
+                - generic [ref=e164]: ✓ Login flow
+                - generic [ref=e165]: ✓ Account view
+                - generic [ref=e166]: ✓ App navigation
+            - generic [ref=e167]:
+              - generic [ref=e168]: MOBILE TESTING
+              - heading "Mobile app automation" [level=3] [ref=e170]
+              - paragraph [ref=e171]: Native and hybrid app scenarios tested across iOS and Android environments.
+              - generic [ref=e172]:
+                - generic [ref=e173]: Appium
+                - generic [ref=e174]: Android
+                - generic [ref=e175]: iOS
+          - article [ref=e176]:
+            - generic [aria-hidden] [ref=e177]:
+              - generic [ref=e178]: Delivery pipeline
+              - generic [ref=e179]:
+                - generic [ref=e180]:
+                  - generic [ref=e181]: "01"
+                  - generic [ref=e182]: Build
+                  - generic [ref=e183]: ✓
+                - generic [ref=e185]:
+                  - generic [ref=e186]: "02"
+                  - generic [ref=e187]: Test
+                  - generic [ref=e188]: ✓
+                - generic [ref=e190]:
+                  - generic [ref=e191]: "03"
+                  - generic [ref=e192]: Deploy
+                  - generic [ref=e193]: →
+              - generic [ref=e194]:
+                - generic [ref=e195]: Quality checks
+                - generic [ref=e196]: Passed
+            - generic [ref=e200]:
+              - generic [ref=e201]: CI / CD
+              - heading "Automated quality gates" [level=3] [ref=e203]
+              - paragraph [ref=e204]: Test execution linked to delivery workflows for faster, clearer release feedback.
+              - generic [ref=e205]:
+                - generic [ref=e206]: Jenkins
+                - generic [ref=e207]: GitHub Actions
+          - article [ref=e208]:
+            - generic [aria-hidden] [ref=e209]:
+              - generic [ref=e210]: accessibility report
+              - generic [ref=e215]:
+                - generic [ref=e216]: AA
+                - generic [ref=e217]: Accessibility checks
+              - generic [ref=e218]:
+                - generic [ref=e219]: ✓
+                - generic [ref=e220]: Text alternatives
+                - generic [ref=e221]: Passed
+              - generic [ref=e222]:
+                - generic [ref=e223]: ✓
+                - generic [ref=e224]: Keyboard access
+                - generic [ref=e225]: Passed
+              - generic [ref=e226]:
+                - generic [ref=e227]: ✓
+                - generic [ref=e228]: Contrast review
+                - generic [ref=e229]: Reviewed
+            - generic [ref=e230]:
+              - generic [ref=e231]: ACCESSIBILITY
+              - heading "Accessible experiences" [level=3] [ref=e233]
+              - paragraph [ref=e234]: Automated accessibility scans paired with practical WCAG 2.1 AA review.
+              - generic [ref=e235]:
+                - generic [ref=e236]: Axe
+                - generic [ref=e237]: WCAG 2.1 AA
+          - article [ref=e238]:
+            - generic [aria-hidden] [ref=e239]:
+              - generic [ref=e240]:
+                - generic [ref=e241]: Quality strategy
+                - generic [ref=e242]: ↗
+              - generic [ref=e243]:
+                - generic [ref=e244]: Requirements
+                - generic [ref=e246]: "01"
+              - generic [ref=e247]:
+                - generic [ref=e248]: Test design
+                - generic [ref=e250]: "02"
+              - generic [ref=e251]:
+                - generic [ref=e252]: Automation
+                - generic [ref=e254]: "03"
+              - generic [ref=e255]:
+                - generic [ref=e256]: Release checks
+                - generic [ref=e258]: "04"
+            - generic [ref=e259]:
+              - generic [ref=e260]: TEST STRATEGY
+              - heading "Quality from the start" [level=3] [ref=e262]
+              - paragraph [ref=e263]: Risk-based test planning and early collaboration across product and engineering teams.
+              - generic [ref=e264]:
+                - generic [ref=e265]: Test strategy
+                - generic [ref=e266]: Agile
+      - region "Experience across teams and industries." [ref=e267]:
+        - generic [ref=e268]:
+          - heading "Experience across teams and industries." [level=2] [ref=e269]: Experience acrossteams and industries.
+          - paragraph [ref=e270]: Quality engineering and automation work across payments, financial services, insurance, healthcare, e-commerce, and enterprise applications.
+          - paragraph [ref=e271]: I have led QA teams of up to eight engineers, introduced CI/CD quality gates, and mentored teams in modern testing practices.
+        - generic [ref=e272]:
+          - generic [ref=e273]:
+            - generic [ref=e274]: Current
+            - generic [ref=e275]: Senior QA Specialist
+            - generic [ref=e276]: LTIMindtree
+          - generic [ref=e277]:
+            - generic [ref=e278]: Leadership
+            - generic [ref=e279]: QA Lead · QA Manager
+            - generic [ref=e280]: Dataformix Technologies · Admiral India
+          - generic [ref=e281]:
+            - generic [ref=e282]: Earlier roles
+            - generic [ref=e283]: QA Engineer · Senior QA Engineer
+            - generic [ref=e284]: Truetech · Tech Mahindra · Mindtree · Born Group
+          - generic [ref=e285]:
+            - generic [ref=e286]: Foundations
+            - generic [ref=e287]: QA Engineer
+            - generic [ref=e288]: Conduent · DXC Technology · Syntel · Accenture
+      - generic [ref=e289]:
+        - generic [ref=e290]:
+          - heading "Let’s build confidence into your next release." [level=2] [ref=e292]: Let’s build confidenceinto your next release.
+          - link "Start a conversation" [ref=e293] [cursor=pointer]:
+            - /url: mailto:jaikumar.j14@gmail.com?subject=QA%20automation%20discussion
+            - text: Start a conversation
+            - generic [aria-hidden] [ref=e294]: ↗
+        - generic [ref=e295]:
+          - link "Jayakumar Jayabalan" [ref=e296] [cursor=pointer]:
+            - /url: "#main"
+            - generic [aria-hidden] [ref=e297]: J
+          - generic [ref=e299]:
+            - link "Email" [ref=e300] [cursor=pointer]:
+              - /url: mailto:jaikumar.j14@gmail.com
+            - link "LinkedIn" [ref=e301] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/jaikumarj/
+            - link "GitHub" [ref=e302] [cursor=pointer]:
+              - /url: https://github.com/jaikumar-code
+          - generic [ref=e303]: © 2026 Jayakumar Jayabalan

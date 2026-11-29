@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-label="Testing pipeline">
+  <rect width="900" height="220" fill="#dce7ee"/>
+  <g fill="none" stroke="#087ea4" stroke-width="3">
+    <path d="M80 110H820"/><path d="M80 110V55H820V110"/>
+  </g>
+  <g fill="#087ea4">
+    <rect x="50" y="80" width="160" height="60"/><rect x="370" y="80" width="160" height="60"/><rect x="690" y="80" width="160" height="60"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#fff" text-anchor="middle">
+    <text x="130" y="116">Build</text><text x="450" y="116">Test</text><text x="770" y="116">Release</text>
+  </g>
+</svg>

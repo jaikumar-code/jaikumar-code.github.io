@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" role="img" aria-label="Automation testing lanes">
+  <rect width="800" height="180" fill="#dce7ee"/>
+  <g fill="none" stroke="#087ea4" stroke-width="3">
+    <path d="M80 90H720"/>
+    <circle cx="80" cy="90" r="12" fill="#087ea4"/><circle cx="300" cy="90" r="12" fill="#087ea4"/>
+    <circle cx="520" cy="90" r="12" fill="#087ea4"/><circle cx="720" cy="90" r="12" fill="#087ea4"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#123249" text-anchor="middle">
+    <text x="80" y="145">Strategy</text><text x="300" y="145">Automation</text>
+    <text x="520" y="145">CI/CD</text><text x="720" y="145">Release</text>
+  </g>
+</svg>
