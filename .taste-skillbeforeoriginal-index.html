@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-type="portfolio" data-radius="soft" data-buttons="pill" data-motion="hero-enter">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Management - QA Lead Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/motion/motion.css" as="style">
+  <meta name="description" content="Order management dashboard for QA Lead - track daily orders and shipments">
+  <meta name="page-type" content="detail">
+  <meta name="site-kind" content="service">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="initials">JJ</span>
+        </div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#overview" class="nav-link active">Overview</a></li>
+            <li><a href="#details" class="nav-link">Details</a></li>
+            <li><a href="#reports" class="nav-link">Reports</a></li>
+            <li><a href="#settings" class="nav-link">Settings</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-tertiary">Profile</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- Overview Section -->
+    <section id="overview" class="overview-section" style="--h: 1;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Today's Orders</h2>
+          <p class="section-subhead">40 orders • 18€ - 240€ • Generated 2026-11-29</p>
+        </div>
+
+        <div class="overview-summary">
+          <div class="summary-card">
+            <div class="summary-value" id="total-orders">40</div>
+            <div class="summary-label">Total Orders</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-value" id="shipped-today">0</div>
+            <div class="summary-label">Shipped Today</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-value" id="pending-today">40</div>
+            <div class="summary-label">Pending Shipment</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-value" id="total-value">8,452</div>
+            <div class="summary-label">Total Value (EUR)</div>
+          </div>
+        </div>
+
+        <div class="orders-list" id="orders-list">
+          <!-- Orders will be rendered by JavaScript -->
+        </div>
+
+        <div class="actions-bar">
+          <button class="btn btn-primary" id="print-labels-btn" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5M5 7l7 5 7-5"/>
+            </svg>
+            Print Labels for Due Today
+          </button>
+          <button class="btn btn-secondary" id="refresh-btn">Refresh</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details" class="details-section" style="--h: 1;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Order Status Details</h2>
+          <p class="section-subhead">Filter and search orders</p>
+        </div>
+
+        <div class="filters-bar">
+          <select class="filter-select" id="status-filter">
+            <option value="all">All Statuses</option>
+            <option value="pending">Pending</option>
+            <option value="shipped">Shipped</option>
+          </select>
+          <select class="filter-select" id="date-filter">
+            <option value="today">Due Today</option>
+            <option value="this-week">This Week</option>
+            <option value="overdue">Overdue</option>
+          </select>
+        </div>
+
+        <div class="orders-list" id="details-list">
+          <!-- Filtered orders will be rendered here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section id="reports" class="reports-section" style="--h: 1;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Daily Reports</h2>
+          <p class="section-subhead">Shipment performance and analytics</p>
+        </div>
+
+        <div class="reports-grid">
+          <div class="report-card">
+            <h3 class="report-title">Shipped Today</h3>
+            <div class="report-value" id="report-shipped-today">0</div>
+            <div class="report-percent">0%</div>
+          </div>
+          <div class="report-card">
+            <h3 class="report-title">Pending Shipment</h3>
+            <div class="report-value" id="report-pending">40</div>
+            <div class="report-percent">100%</div>
+          </div>
+          <div class="report-card">
+            <h3 class="report-title">Total Revenue</h3>
+            <div class="report-value" id="report-revenue">8,452</div>
+            <div class="report-percent">EUR</div>
+          </div>
+          <div class="report-card">
+            <h3 class="report-title">Average Order Value</h3>
+            <div class="report-value" id="report-average">211</div>
+            <div class="report-percent">EUR</div>
+          </div>
+        </div>
+
+        <div class="charts-container">
+          <canvas id="amount-distribution" height="200"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Settings Section -->
+    <section id="settings" class="settings-section" style="--h: 1;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Settings</h2>
+          <p class="section-subhead">Preferences and display options</p>
+        </div>
+
+        <div class="settings-grid">
+          <div class="setting-item">
+            <label class="setting-label">Theme</label>
+            <div class="setting-control">
+              <label class="radio-option">
+                <input type="radio" name="theme" value="light" checked>
+                <span>Light</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="theme" value="dark">
+                <span>Dark</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="setting-item">
+            <label class="setting-label">Date Format</label>
+            <div class="setting-control">
+              <select class="select-control">
+                <option value="MM/DD/YYYY">MM/DD/YYYY</option>
+                <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+                <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="setting-item">
+            <label class="setting-label">Auto-refresh</label>
+            <div class="setting-control">
+              <label class="checkbox-option">
+                <input type="checkbox" id="auto-refresh" checked>
+                <span>Enable auto-refresh every 30 minutes</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="setting-item">
+            <label class="setting-label">Order Status Column</label>
+            <div class="setting-control">
+              <select class="select-control">
+                <option value="status">Status</option>
+                <option value="due-date">Due Date</option>
+                <option value="customer">Customer</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions-bar">
+          <button class="btn btn-primary" id="save-settings-btn">Save Settings</button>
+          <button class="btn btn-secondary" id="reset-settings-btn">Reset</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <ul>
+            <li>
+              <a href="mailto:jaikumar.j14@gmail.com" class="footer-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                jaikumar.j14@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/jaikumarj/" target="_blank" rel="noopener" class="footer-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                  <circle cx="18" cy="4" r="2"/>
+                </svg>
+                LinkedIn: jaikumarj
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/jaikumar-code" target="_blank" rel="noopener" class="footer-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 19c-5 1-5-4-8-5-3 4-4 4-7 4-3 0-5-1-7-4-2-3-4-4-1-7-2 1-4 4-3 6 4s4 1 7 4c3 0 5-1 7-4 3-3 4-4 7-4 3 0 5 1 7 4 2 3 4 4 1 7z"/>
+                  <circle cx="5" cy="18" r="1"/>
+                  <circle cx="19" cy="18" r="1"/>
+                </svg>
+                GitHub: jaikumar-code
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-bottom">
+          <div class="credit">
+            <span>© 2026 Jayakumar Jayabalan</span>
+            <span>All rights reserved</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

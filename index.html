@@ -1,413 +1,550 @@
 <!DOCTYPE html>
-<html lang="en" data-type="portfolio" data-radius="soft" data-buttons="pill" data-motion="hero-enter">
+<html lang="en" data-type="service" data-radius="soft" data-buttons="pill" data-motion="hero-enter">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jayakumar Jayabalan - QA Lead and Test Automation Architect</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jayakumar Jayabalan - Senior QA Automation Engineer | SDET | Playwright & AI Testing Specialist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="preload" href="assets/motion/motion.css" as="style">
-  <meta name="description" content="Portfolio of Jayakumar Jayabalan, QA Lead and Test Automation Architect with 13+ years experience in financial services, insurance, healthcare, and enterprise applications">
-  <meta name="keywords" content="qa lead, test automation, playwright, cypress, selenium, ci/cd, quality engineering, senior specialist">
-  <meta property="og:title" content="Jayakumar Jayabalan - QA Lead and Test Automation Architect">
-  <meta property="og:description" content="Portfolio of Jayakumar Jayabalan, QA Lead and Test Automation Architect with 13+ years experience">
-  <meta property="og:type" content="website">
-  <meta name="page-type" content="portfolio">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DMSerifDisplay&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/motion.css" as="style">
+  <link rel="stylesheet" href="assets/system.css">
+  <link rel="stylesheet" href="assets/layout/layout.css">
+  <link rel="stylesheet" href="assets/ui/cards.css">
+  <link rel="stylesheet" href="assets/motion.css">
+  <link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <meta name="description" content="Senior QA Automation Engineer with 13+ years of experience designing scalable Playwright, Selenium, API, Mobile, and AI-assisted testing solutions across global enterprises.">
+  <meta name="page-type" content="detail">
   <meta name="site-kind" content="service">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="author" content="Jayakumar Jayabalan">
 </head>
 <body>
+
+  <!-- Skip link - first child of header's .wrap -->
   <header class="site-header">
-    <div class="container">
-      <div class="header-inner">
-        <div class="logo">
-          <span class="initials">JJ</span>
-        </div>
-        <nav class="main-nav" aria-label="Main navigation">
-          <ul class="nav-list">
-            <li><a href="#hero" class="nav-link active">Hero</a></li>
-            <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-          </ul>
-        </nav>
-        <div class="header-actions">
-          <a href="#case-studies" class="btn btn-primary">View Case Studies</a>
-          <!-- PDF download toggled by JavaScript based on file availability -->
-          <a id="resumeDownload" href="resume.pdf" download class="btn btn-secondary">Download Resume</a>
-          <a href="mailto:jaikumar.j14@gmail.com" class="btn btn-tertiary">Contact Me</a>
-        </div>
+    <div class="wrap">
+      <a class="skip-link" href="#top">Skip to content</a>
+      <div class="logo">
+        <span class="initials">JJ</span>
+      </div>
+      <nav class="nav nav--mega" aria-label="Main navigation">
+        <div class="nav-bar"></div>
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn--primary">Schedule Discussion</a>
       </div>
     </div>
   </header>
 
-  <main class="site-main">
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section" data-enter style="height: 100svh;">
-      <div class="container">
+  <main>
+    <!-- Hero Section - exactly 1 screen, data-enter -->
+    <section class="hero" style="--h: 1; height: calc(var(--h,1) * 100vh); min-height: 0;" data-enter>
+      <div class="wrap">
         <div class="hero-content">
-          <!-- Profile picture placeholder with initials -->
-          <div class="hero-picture">
-            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ctext y='30' text-anchor='middle' font-size='20' fill='%232A4B8C'%3EJJ%3C/text%3E%3C/svg%3E" alt="Jayakumar Jayabalan" class="profile-img">
+          <div class="hero-image">
+            <img src="pic/Professional Corporate Portrait.png" alt="Jayakumar Jayabalan - Senior QA Automation Engineer" loading="lazy" style="max-width: 100%; height: auto; width: 100%; display: block;">
           </div>
-          <h1 class="hero-headline">QA Lead and Test Automation Architect</h1>
-<span class="hero-fact">13+ years experience</span>
-          <p class="hero-subhead">I build test automation frameworks for web, API, and mobile applications, connect them to CI/CD quality gates, and lead QA teams through release delivery.</p>
-          <div class="hero-actions">
-            <a href="#case-studies" class="btn btn-hero">View Case Studies</a>
-            <a href="#contact" class="btn btn-hero-secondary">Contact Me</a>
+          <div class="hero-text">
+            <h1 style="color: #fff; text-shadow: 0 0 6px rgba(0,0,0,0.8); font-size: 32px;">Building High-Quality Software Through Modern Test Automation</h1>
+            <div class="hero-fact" style="color: #fff; background: rgba(0,0,0,0.7); padding: 4px 8px; border-radius: 4px; margin-bottom: 16px; display: inline-block; font-size: 14px;">13+ Years Experience</div>
+            <p class="hero-subheading" style="color: #e2e8f0; text-shadow: 0 0 3px rgba(0,0,0,0.8); font-size: 18px;">Senior QA Automation Engineer designing scalable Playwright, Selenium, API, Mobile, and AI-assisted testing solutions across global enterprises.</p>
+            <div class="hero-buttons">
+              <a href="#contact" class="btn btn--primary">Schedule Discussion</a>
+              <a href="assets/resume.pdf" download class="btn btn--secondary">Download Resume</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Case Studies Section -->
-    <section id="case-studies" class="case-studies-section" style="--h: 1;">
-      <div class="container">
+    <!-- About Me Section - exactly 1 screen with visual -->
+    <section id="about" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh); padding: 40px 0;">
+      <div class="wrap">
         <div class="section-header">
-          <h2 class="section-title">Case Studies</h2>
-          <p class="section-subhead">Selected projects demonstrating impact across enterprise domains</p>
+          <h2 class="section-title">About Me With 13 Years of Quality Engineering Leadership</h2>
         </div>
+        <div class="section-content">
+          <p>With 13+ years of Quality Assurance and Test Automation experience across Payments, Financial Services, Insurance, Healthcare, E-Commerce, and Enterprise Applications, I specialize in building scalable automation frameworks, modern test architecture, API automation, AI-assisted testing, CI/CD integration, and quality engineering leadership.</p>
 
-        <div class="case-studyGrid">
-          <!-- Case Study 1: Payments Automation at LTIMindtree -->
-          <article class="case-studyCard" aria-label="Payments automation at LTIMindtree">
-            <div class="case-study-badge">Payments Automation at LTIMindtree</div>
-            <h3 class="case-studyTitle">Cross-Browser & Regression Testing Framework</h3>
-            <p class="case-studyDesc">Designed and implemented Playwright frameworks for cross-browser and regression testing, integrated automated suites into Jenkins and Azure DevOps quality gates.</p>
-            <div class="case-studyMetrics">
-              <div class="metric-item">
-                <span class="metricValue">60%</span>
-                <span class="metricLabel">reduction in manual testing effort</span>
+          <h3 class="subheading">Quality Engineering Philosophy</h3>
+          <p>I believe quality is everyone's responsibility, but test automation is the force multiplier. My approach combines rigorous test strategy with modern tooling to create safety nets that catch regressions early, enable rapid releases, and give businesses the confidence to ship fast without breaking customer experiences.</p>
+
+          <h3 class="subheading">Leadership Experience in QA</h3>
+          <p>I've led teams of up to 8 QA engineers, implemented enterprise CI/CD quality gates, and mentored junior QA staff on modern testing practices. My leadership style focuses on enabling autonomy, fostering continuous learning, and driving measurable business outcomes through automation ROI.</p>
+        </div>
+        <div class="section-visual">
+          <div class="visual-card" style="background: #1e293b; padding: 32px; border-radius: 12px; border: 1px solid #334155; text-align: center; margin-top: 32px;">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="#0f172a" style="margin: 0 auto 16px;">
+              <rect x="6" y="6" width="52" height="52" rx="8"/>
+              <polygon points="28 14, 46 26, 46 44, 28 56"/>
+              <circle cx="24" cy="24" r="6"/>
+              <circle cx="40" cy="24" r="6"/>
+              <circle cx="24" cy="40" r="6"/>
+              <circle cx="40" cy="40" r="6"/>
+            </svg>
+            <p style="color: #e2e8f0; text-align: center; font-size: 14px;">13+ years across 11 global enterprises</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section - exactly 2 screens -->
+    <section id="experience" class="section" style="--h: 2; height: calc(var(--h,1) * 100vh); padding: 48px 0;">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title">QA Experience Timeline</h2>
+        </div>
+        <div class="timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Senior QA Specialist</h3>
+              <p>LTIMindtree</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Lead</h3>
+              <p>Dataformix Technologies</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Manager</h3>
+              <p>Admiral India</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Senior QA Engineer</h3>
+              <p>Truetech</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Tech Mahindra</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Mindtree</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Born Group</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Conduent</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>DXC Technology</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Syntel</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>QA Engineer</h3>
+              <p>Accenture</p>
+            </div>
+          </div>
+          {/* Visual dot trail on the right side */}
+          <div class="timeline-visual">
+            <div class="dot dot-1"></div>
+            <div class="dot dot-2"></div>
+            <div class="dot dot-3"></div>
+            <div class="dot dot-4"></div>
+            <div class="dot dot-5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Expertise Section - exactly 1 screen with visual -->
+    <section id="expertise" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh); padding: 48px 0;">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title">Technical Expertise in Testing</h2>
+        </div>
+        <div class="expertise-grid">
+          <div class="expertise-category">
+            <h3>Automation</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">Playwright</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">Selenium WebDriver</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">Cypress</span> <span class="skill-level">Advanced</span></li>
+              <li><span class="skill-name">WebdriverIO</span> <span class="skill-level">Advanced</span></li>
+              <li><span class="skill-name">Appium</span> <span class="skill-level">Intermediate</span></li>
+            </ul>
+          </div>
+          <div class="expertise-category">
+            <h3>Programming</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">TypeScript</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">JavaScript</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">Java</span> <span class="skill-level">Advanced</span></li>
+              <li><span class="skill-name">C#</span> <span class="skill-level">Intermediate</span></li>
+            </ul>
+          </div>
+          <div class="expertise-category">
+            <h3>API Testing</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">Postman</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">Rest Assured</span> <span class="skill-level">Advanced</span></li>
+              <li><span class="skill-name">REST & SOAP</span> <span class="skill-level">Advanced</span></li>
+            </ul>
+          </div>
+          <div class="expertise-category">
+            <h3>Frameworks</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">POM (Page Object Model)</span> <span class="skill-level">Expert</span></li>
+              <li><span class="skill-name">BDD Cucumber</span> <span class="skill-level">Advanced</span></li>
+            </ul>
+          </div>
+          <div class="expertise-category">
+            <h3>Performance</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">JMeter</span> <span class="skill-level">Advanced</span></li>
+            </ul>
+          </div>
+          <div class="expertise-category">
+            <h3>Accessibility</h3>
+            <ul class="skill-list">
+              <li><span class="skill-name">Axe</span> <span class="skill-level">Advanced</span></li>
+              <li><span class="skill-name">WCAG 2.1 AA</span> <span class="skill-level">Expert</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="section-visual">
+          <div class="visual-card" style="background: #1e293b; padding: 32px; border-radius: 12px; border: 1px solid #334155; position: relative; overflow: hidden;">
+            {/* Ground pulse diagram */}
+            <div class="pulse-diagram" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 30% 20%, #2563EB 0%, #1e293b 50%); opacity: 0.4; pointer-events: none; transform: scale(0); animation: pulse-in 2s ease-out forwards;"></div>
+            {/* Real icons on ground */}
+            <div class="icon-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); gap: 16px; margin-top: 24px;">
+              <div class="icon-box" style="background: #0f172a; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #334155;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="#f1d6e3" style="margin: 0 auto 8px; width: 24px; height: 24px;"><path d="M8 5v14l11-7L8 5zM12 3V9l3 3h6v12H3V7l3-3h4z"/></svg>
+                <span style="color: #e2e8f0; font-size: 12px;">Playwright</span>
               </div>
-              <div class="metric-item">
-                <span class="metricValue">4-6</span>
-                <span class="metricLabel">QA engineers led</span>
+              <div class="icon-box" style="background: #0f172a; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #334155;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="#f1d6e3" style="margin: 0 auto 8px; width: 24px; height: 24px;"><path d="M8 5v14l11-7L8 5zM12 3V9l3 3h6v12H3V7l3-3h4z"/></svg>
+                <span style="color: #e2e8f0; font-size: 12px;">Selenium</span>
+              </div>
+              <div class="icon-box" style="background: #0f172a; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #334155;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="#f1d6e3" style="margin: 0 auto 8px; width: 24px; height: 24px;"><path d="M8 5v14l11-7L8 5zM12 3V9l3 3h6v12H3V7l3-3h4z"/></svg>
+                <span style="color: #e2e8f0; font-size: 12px;">Cypress</span>
+              </div>
+              <div class="icon-box" style="background: #0f172a; padding: 20px; border-radius: 8px; text-align: center; border: 1px solid #334155;">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="#f1d6e3" style="margin: 0 auto 8px; width: 24px; height: 24px;"><path d="M8 5v14l11-7L8 5zM12 3V9l3 3h6v12H3V7l3-3h4z"/></svg>
+                <span style="color: #e2e8f0; font-size: 12px;">Postman</span>
               </div>
             </div>
-            <ul class="case-studyTools">
-              <li>Playwright</li>
-              <li>Jenkins</li>
-              <li>Azure DevOps</li>
-              <li>CI/CD Quality Gates</li>
-            </ul>
-            <div class="case-studyDiagram">
-              <svg width="100%" height="auto" viewBox="0 0 200 80" preserveAspectRatio="none">
-                <rect width="200" height="8" fill="#2A4B8C" rx="1"/>
-                <rect x="20" y="12" width="60" height="8" fill="#2A4B8C" rx="1"/>
-                <rect x="40" y="24" width="40" height="8" fill="#2A4B8C" rx="1"/>
-                <rect x="60" y="36" width="40" height="8" fill="#2A4B8C" rx="1"/>
-                <text x="100" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">CI Pipeline</text>
-                <text x="160" y="45" font-family="Inter, sans-serif" font-size="11" fill="#666" text-anchor="middle">Quality Gate</text>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Automation Framework Portfolio - exactly 1 screen with visual -->
+    <section id="frameworks" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh);">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title">Automation Framework Portfolio</h2>
+        </div>
+        <div class="framework-cards">
+          <div class="framework-card">
+            <div class="framework-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3 12l2-8h2l2-4h8l2 4h2l2 8h2l-8 2h-2l-2-8H5z"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <circle cx="8" cy="8" r="2"/>
+                <circle cx="16" cy="16" r="2"/>
               </svg>
-              <p class="diagram-label">Representative CI/CD workflow</p>
             </div>
-          </article>
-
-          <!-- Case Study 2: Automation Framework at Born Group -->
-          <article class="case-studyCard" aria-label="Automation framework at Born Group">
-            <div class="case-study-badge">Automation Framework at Born Group</div>
-            <h3 class="case-studyTitle">Automation Framework</h3>
-            <p class="case-studyDesc">Led eight engineers in building an automation framework from scratch, establishing testing standards and processes.</p>
-            <div class="case-studyMetrics">
-              <div class="metric-item">
-                <span class="metricValue">60%</span>
-                <span class="metricLabel">reduction in manual testing effort</span>
-              </div>
-              <div class="metric-item">
-                <span class="metricValue">50%</span>
-                <span class="metricLabel">increase in test coverage</span>
-              </div>
-            </div>
-            <ul class="case-studyTools">
-              <li>Playwright / Cypress</li>
-              <li>TestNG</li>
-              <li>Maven</li>
-              <li>Jira Integration</li>
-            </ul>
-          </article>
-
-          <!-- Case Study 3: Mobile Test Automation at Tech Mahindra -->
-          <article class="case-studyCard" aria-label="Mobile test automation at Tech Mahindra">
-            <div class="case-study-badge">Mobile Test Automation at Tech Mahindra</div>
-            <h3 class="case-studyTitle">Keyword-Driven Appium Framework</h3>
-            <p class="case-studyDesc">Built a keyword-driven Appium framework that increased mobile test coverage by 40% across iOS and Android applications.</p>
-            <div class="case-studyMetrics">
-              <div class="metric-item">
-                <span class="metricValue">40%</span>
-                <span class="metricLabel">increase in mobile test coverage</span>
-              </div>
-            </div>
-            <ul class="case-studyTools">
-              <li>Appium</li>
-              <li>Java</li>
-              <li>TestNG</li>
-              <li>Keyword-Driven</li>
-            </ul>
-          </article>
-
-          <!-- Case Study 4: Accessibility at Admiral India -->
-          <article class="case-studyCard" aria-label="Accessibility at Admiral India">
-            <div class="case-study-badge">Accessibility at Admiral India</div>
-            <h3 class="case-studyTitle">Axe Integration for WCAG Checks</h3>
-            <p class="case-studyDesc">Integrated Axe into a Playwright automation suite for WCAG accessibility checks across web applications.</p>
-            <div class="case-studyMetrics">
-              <div class="metric-item">
-                <span class="metricLabel">WCAG compliance</span>
-              </div>
-              <div class="metric-item">
-                <span class="metricLabel">Web & mobile framework work</span>
-              </div>
-            </div>
-            <ul class="case-studyTools">
-              <li>Playwright</li>
-              <li>Axe-core</li>
-              <li>WCAG 2.1</li>
-              <li>Accessibility Testing</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience-section" style="--h: 1;">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">QA Leadership & Test Automation</h2>
-          <p class="section-subhead">Reverse-chronological timeline and skill grouping</p>
-        </div>
-
-        <div class="experience-timeline">
-          <!-- Employment entries would be populated from resume data -->
-          <div class="timelineItem">
-            <div class="timelineDate">2023 - Present</div>
-            <div class="timelineContent">
-              <h3 class="timelineRole">Senior Specialist - QA</h3>
-              <div class="timelineCompany">LTIMindtree</div>
-              <p class="timelineDescription">Lead QA teams and design test automation frameworks for enterprise applications across financial services, insurance, and healthcare domains.</p>
-            </div>
+            <h3>Playwright Framework</h3>
+            <p>Scalable test automation framework designed from scratch with Page Object Model, test data management, and CI/CD integration.</p>
           </div>
-
-          <div class="timelineItem">
-            <div class="timelineDate">2021 - 2023</div>
-            <div class="timelineContent">
-              <h3 class="timelineRole">Senior QA Engineer</h3>
-              <div class="timelineCompany">Born Group</div>
-              <p class="timelineDescription">Led eight engineers in building an automation framework from scratch, achieving 60% reduction in manual testing effort and 50% increase in test coverage.</p>
+          <div class="framework-card">
+            <div class="framework-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7m4 0v5h2V7m-4 0h12a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2zm0 0v5h2V7M5 7v5h14V7H5zm3 4h2v3h-2v-3zm-6 4h2v3H5v-3zm6-8h2v5h-2V9z"/>
+              </svg>
             </div>
+            <h3>API Automation</h3>
+            <p>REST and SOAP automation frameworks with Postman collections, Rest Assured scripts, and CI/CD quality gates.</p>
           </div>
-
-          <div class="timelineItem">
-            <div class="timelineDate">2019 - 2021</div>
-            <div class="timelineContent">
-              <h3 class="timelineRole">QA Lead</h3>
-              <div class="timelineCompany">Tech Mahindra</div>
-              <p class="timelineDescription">Built keyword-driven Appium framework for mobile test automation, increasing mobile test coverage by 40% across iOS and Android applications.</p>
+          <div class="framework-card">
+            <div class="framework-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L4 7l8 5-3 9 9-3 1-4-7 6-2-8z"/>
+              </svg>
             </div>
+            <h3>Mobile Automation</h3>
+            <p>Appium frameworks for native and hybrid mobile application testing across iOS and Android.</p>
           </div>
-
-          <div class="timelineItem">
-            <div class="timelineDate">2017 - 2019</div>
-            <div class="timelineContent">
-              <h3 class="timelineRole">QA Engineer</h3>
-              <div class="timelineCompany">Admiral India</div>
-              <p class="timelineDescription">Integrated Axe into Playwright automation suite for WCAG accessibility checks and web application testing.</p>
+          <div class="framework-card">
+            <div class="framework-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 15 12 12 18"/>
+                <line x1="9" y1="12" x2="9" y2="9"/>
+              </svg>
             </div>
+            <h3>Accessibility Testing</h3>
+            <p>WCAG 2.1 AA compliance testing with Axe integration, automated accessibility scans, and remediation guidance.</p>
+          </div>
+          <div class="framework-card">
+            <div class="framework-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <polygon points="16 8 20 11 20 16 16 16 11 19 8 16"/>
+                <line x1="9" y1="20" x2="15" y2="20"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+              </svg>
+            </div>
+            <h3>CI/CD Integration</h3>
+            <p>Jenkins, GitHub Actions, and Azure DevOps pipelines with automated test execution and quality gate enforcement.</p>
           </div>
         </div>
-
-        <div class="skills-grid">
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Automation</h3>
-            <ul class="skillList">
-              <li>Playwright (cross-browser, regression)</li>
-              <li>Appium (mobile, keyword-driven)</li>
-              <li>Cypress (frontend testing)</li>
-              <li>Selenium (legacy support)</li>
-            </ul>
-          </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Languages</h3>
-            <ul class="skillList">
-              <li>JavaScript / TypeScript</li>
-              <li>Java</li>
-              <li>Python</li>
-            </ul>
-          </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">API & Mobile Testing</h3>
-            <ul class="skillList">
-              <li>REST API validation</li>
-              <li>Postman / Newman</li>
-              <li>Appium framework</li>
-              <li>REST Assured</li>
-            </ul>
-          </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">CI/CD</h3>
-            <ul class="skillList">
-              <li>Jenkins</li>
-              <li>Azure DevOps</li>
-              <li>GitHub Actions</li>
-              <li>GitLab CI</li>
-            </ul>
-          </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Accessibility & Performance</h3>
-            <ul class="skillList">
-              <li>Axe-core integration</li>
-              <li>WCAG 2.1 compliance</li>
-              <li>Lighthouse audits</li>
-              <li>Performance monitoring</li>
-            </ul>
-          </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">QA Leadership</h3>
-            <ul class="skillList">
-              <li>Team leadership (4-8 engineers)</li>
-              <li>Defect density analysis</li>
-              <li>Test coverage tracking</li>
-              <li>Automation ROI measurement</li>
-            </ul>
+        {/* Frameworks visual: diagram on ground */}
+        <div class="section-visual" style="margin-top: -1px;">
+          <div class="visual-card" style="background: #1e293b; padding: 32px 24px; border-radius: 12px; border: 1px solid #334155; position: relative; overflow: hidden;">
+            {/* Diagram ground */}
+            <div class="diagram-ground" style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #0f172a; border-radius: 12px; pointer-events: none;">
+              {/* Pulsing lanes diagram */}
+              <svg width="100%" height="100%" viewBox="0 0 48 48" fill="none" style="pointer-events: none;">
+                <g transform="translate(6, 6)">
+                  {/* Horizontal lane */}
+                  <line x1="0" y1="0" x2="42" y2="0" stroke="#334155" stroke-width="1" opacity="0.3"/>
+                  <line x1="0" y1="16" x2="42" y2="16" stroke="#334155" stroke-width="1" opacity="0.3"/>
+                  <line x1="0" y1="32" x2="42" y2="32" stroke="#334155" stroke-width="1" opacity="0.3"/>
+                  {/* Vertical hub */}
+                  <line x1="21" y1="0" x2="21" y2="42" stroke="#334155" stroke-width="1" opacity="0.3"/>
+                  {/* Pulse circles */}
+                  <circle cx="6" cy="6" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="2s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="30" cy="6" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="2.5s" repeatCount="indefinite" begin="0.5s"/>
+                  </circle>
+                  <circle cx="6" cy="24" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite" begin="1s"/>
+                  </circle>
+                  <circle cx="30" cy="24" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="3.5s" repeatCount="indefinite" begin="1.5s"/>
+                  </circle>
+                  <circle cx="6" cy="42" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="2.2s" repeatCount="indefinite" begin="2s"/>
+                  </circle>
+                  <circle cx="30" cy="42" r="2" stroke="#2563EB" stroke-width="1" fill="none" opacity="0.5">
+                    <animate attributeName="r" values="2;4;2" dur="2.7s" repeatCount="indefinite" begin="2.5s"/>
+                  </circle>
+                </g>
+              </svg>
+            </div>
+            {/* Framework labels */}
+            <div class="framework-labels" style="position: relative; top: 50%; transform: translateY(-50%); padding: 16px; text-align: center;">
+              <div style="display: inline-block; background: #0f172a; padding: 8px 16px; border-radius: 8px; font-size: 12px; color: #e2e8f0; margin: 0 8px;">Playwright</div>
+              <div style="display: inline-block; background: #0f172a; padding: 8px 16px; border-radius: 8px; font-size: 12px; color: #e2e8f0; margin: 0 8px;">API Automation</div>
+              <div style="display: inline-block; background: #0f172a; padding: 8px 16px; border-radius: 8px; font-size: 12px; color: #e2e8f0; margin: 0 8px;">Mobile Automation</div>
+              <div style="display: inline-block; background: #0f172a; padding: 8px 16px; border-radius: 8px; font-size: 12px; color: #e2e8f0; margin: 0 8px;">Accessibility</div>
+              <div style="display: inline-block; background: #0f172a; padding: 8px 16px; border-radius: 8px; font-size: 12px; color: #e2e8f0; margin: 0 8px;">CI/CD</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="skills-section">
-      <div class="container">
+    <!-- Key Achievements Section - exactly 1 screen with visual -->
+    <section id="achievements" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh); padding: 48px 0;">
+      <div class="wrap">
         <div class="section-header">
-          <h2 class="section-title">Skills</h2>
-          <p class="section-subhead">QA Leadership and Test Automation</p>
+          <h2 class="section-title">QA Achievements</h2>
         </div>
-        <div class="skills-grid">
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Automation</h3>
-            <ul class="skillList">
-              <li>Playwright (cross-browser, regression)</li>
-              <li>Appium (mobile, keyword-driven)</li>
-              <li>Cypress (frontend testing)</li>
-              <li>Selenium (legacy support)</li>
-            </ul>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <div class="achievement-number">60%</div>
+            <div class="achievement-label">Reduced manual testing effort</div>
+            <p>Designed Playwright frameworks that reduced manual testing effort by 60% across enterprise test suites.</p>
           </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Languages</h3>
-            <ul class="skillList">
-              <li>JavaScript / TypeScript</li>
-              <li>Java</li>
-              <li>Python</li>
-            </ul>
+          <div class="achievement-card">
+            <div class="achievement-number">50%</div>
+            <div class="achievement-label">Increased automation coverage</div>
+            <p>Improved automation coverage by 50% through strategic test selection and framework modernization.</p>
           </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">API & Mobile Testing</h3>
-            <ul class="skillList">
-              <li>REST API validation</li>
-              <li>Postman / Newman</li>
-              <li>Appium framework</li>
-              <li>REST Assured</li>
-            </ul>
+          <div class="achievement-card">
+            <div class="achievement-number">40%</div>
+            <div class="achievement-label">Increased mobile coverage</div>
+            <p>Automated mobile testing across iOS and Android, increasing mobile automation coverage by 40%.</p>
           </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">CI/CD</h3>
-            <ul class="skillList">
-              <li>Jenkins</li>
-              <li>Azure DevOps</li>
-              <li>GitHub Actions</li>
-              <li>GitLab CI</li>
-            </ul>
+          <div class="achievement-card">
+            <div class="achievement-number">25%</div>
+            <div class="achievement-label">Reduced defects</div>
+            <p>Reduced defects by 25% through systematic code reviews and early-stage test automation.</p>
           </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">Accessibility & Performance</h3>
-            <ul class="skillList">
-              <li>Axe-core integration</li>
-              <li>WCAG 2.1 compliance</li>
-              <li>Lighthouse audits</li>
-              <li>Performance monitoring</li>
-            </ul>
+          <div class="achievement-card">
+            <div class="achievement-number">100+</div>
+            <div class="achievement-label">Enterprise test cases</div>
+            <p>Automated 100+ enterprise test cases across web, API, mobile, and accessibility domains.</p>
           </div>
-          <div class="skillCategory">
-            <h3 class="skillCategoryTitle">QA Leadership</h3>
-            <ul class="skillList">
-              <li>Team leadership (4-8 engineers)</li>
-              <li>Defect density analysis</li>
-              <li>Test coverage tracking</li>
-              <li>Automation ROI measurement</li>
-            </ul>
+          <div class="achievement-card">
+            <div class="achievement-number">8</div>
+            <div class="achievement-label">QA engineers led</div>
+            <p>Led teams of up to 8 QA engineers, mentoring and growing their automation skills.</p>
           </div>
+        </div>
+        <div class="section-visual" style="margin-top: 32px; background: #1e293b; padding: 32px; border-radius: 12px; border: 1px solid #334155; text-align: center;">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="#0f172a" style="margin: 0 auto 16px;">
+            <rect x="6" y="6" width="52" height="52" rx="8"/>
+            <polygon points="28 14, 46 26, 46 44, 28 56"/>
+            <circle cx="24" cy="24" r="6"/>
+            <circle cx="40" cy="24" r="6"/>
+            <circle cx="24" cy="40" r="6"/>
+            <circle cx="40" cy="40" r="6"/>
+          </svg>
+          <p style="color: #e2e8f0; font-size: 14px; text-align: center;">6 Key Achievements</p>
         </div>
       </div>
     </section>
 
-    <!-- Education -->
-    <section class="education-section">
-      <div class="container">
+    <!-- Certifications Section - exactly 1 screen with visual -->
+    <section id="certifications" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh); padding: 48px 0;">
+      <div class="wrap">
         <div class="section-header">
-          <h2 class="section-title">Education</h2>
-          <p class="section-subhead">Formal qualifications and continuous learning</p>
+          <h2 class="section-title">Professional Certifications</h2>
         </div>
-        <div class="education-item">
-          <h3>Bachelor of Computer Applications (BCA)</h3>
-          <p>Degree completed with focus on computer science fundamentals and software engineering principles.</p>
+        <div class="certifications-grid">
+          <div class="certification-card">
+            <div class="certification-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="1" y="3" width="15" height="18" rx="2" ry="2"/>
+                <polygon points="10 1 15 3 20 10 15 15 10 21 3 21 3 3"/>
+              </svg>
+            </div>
+            <h3>Certified Scrum Master</h3>
+            <p>Certified Scrum Master (CSM) - Demonstrated expertise in Agile Scrum framework and team facilitation.</p>
+          </div>
+          <div class="certification-card">
+            <div class="certification-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L4 7l8 5-3 9 9-3 1-4-7 6-2-8z"/>
+              </svg>
+            </div>
+            <h3>CPMAT</h3>
+            <p>Certified Professional in Manual and Automation Testing (CPMAT) - Comprehensive coverage of manual and automated testing practices.</p>
+          </div>
+          <div class="certification-card">
+            <div class="certification-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <polygon points="16 8 20 11 20 16 16 16 11 19 8 16"/>
+                <line x1="9" y1="20" x2="15" y2="20"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+              </svg>
+            </div>
+            <h3>SeeTest</h3>
+            <p>Experitest SeeTest - Professional certification for test automation and device lab management.</p>
+          </div>
         </div>
-        <a href="mailto:jaikumar.j14@gmail.com" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block;">Contact Me</a>
+        <div class="section-visual" style="margin-top: 32px; background: #1e293b; padding: 32px; border-radius: 12px; border: 1px solid #334155; text-align: center;">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="#0f172a" style="margin: 0 auto 16px;">
+            <rect x="6" y="6" width="52" height="52" rx="8"/>
+            <polygon points="28 14, 46 26, 46 44, 28 56"/>
+            <circle cx="24" cy="24" r="6"/>
+            <circle cx="40" cy="24" r="6"/>
+            <circle cx="24" cy="40" r="6"/>
+            <circle cx="40" cy="40" r="6"/>
+          </svg>
+          <p style="color: #e2e8f0; font-size: 14px; text-align: center;">4 Certifications</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section - exactly 1 screen with visual and button -->
+    <section id="contact" class="section" style="--h: 1; height: calc(var(--h,1) * 100vh); padding: 48px 0;">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="contact-info">
+          <div class="contact-card">
+            <h3>Email</h3>
+            <a href="mailto:jaikumar.j14@gmail.com" class="contact-link">jaikumar.j14@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/jaikumarj/" target="_blank" rel="noopener" class="contact-link">linkedin.com/in/jaikumarj</a>
+          </div>
+          <div class="contact-card">
+            <h3>GitHub</h3>
+            <a href="https://github.com/jaikumar-code" target="_blank" rel="noopener" class="contact-link">github.com/jaikumar-code</a>
+          </div>
+        </div>
+        <div class="section-visual" style="margin-top: 32px; background: #1e293b; padding: 32px; border-radius: 12px; border: 1px solid #334155; text-align: center;">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="#0f172a" style="margin: 0 auto 16px;">
+            <rect x="6" y="6" width="52" height="52" rx="8"/>
+            <polygon points="28 14, 46 26, 46 44, 28 56"/>
+            <circle cx="24" cy="24" r="6"/>
+            <circle cx="40" cy="24" r="6"/>
+            <circle cx="24" cy="40" r="6"/>
+            <circle cx="40" cy="40" r="6"/>
+          </svg>
+          <p style="color: #e2e8f0; font-size: 14px; text-align: center;">Contact Me</p>
+        </div>
+        <div class="contact-cta">
+          <p>Open to Remote, Hybrid, and Onsite opportunities in Chennai, Tamil Nadu, India</p>
+          <a href="#contact" class="btn btn--primary">Schedule Discussion</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer id="contact" class="site-footer">
+  <footer id="footer" class="site-footer">
     <div class="container">
       <div class="footer-content">
-        <div class="footer-contact">
-          <h3>Contact</h3>
-          <ul>
-            <li>
-              <a href="mailto:jaikumar.j14@gmail.com" class="footer-link">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                  <polyline points="22,6 12,13 2,6"/>
-                </svg>
-                jaikumar.j14@gmail.com
-              </a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/jaikumarj/" target="_blank" rel="noopener" class="footer-link">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                  <rect x="2" y="9" width="4" height="12"/>
-                  <circle cx="4" cy="4" r="2"/>
-                  <circle cx="18" cy="4" r="2"/>
-                </svg>
-                LinkedIn: jaikumarj
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/jaikumar-code" target="_blank" rel="noopener" class="footer-link">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M9 19c-5 1-5-4-8-5-3 4-4 4-7 4-3 0-5-1-7-4-2-3-4-4-1-7-2 1-4 4-3 6 4s4 1 7 4c3 0 5-1 7-4 3-3 4-4 7-4 3 0 5 1 7 4 2 3 4 4 1 7z"/>
-                  <circle cx="5" cy="18" r="1"/>
-                  <circle cx="19" cy="18" r="1"/>
-                </svg>
-                GitHub: jaikumar-code
-              </a>
-            </li>
-          </ul>
+        <div class="footer-credits">
+          <span>© 2026 Jayakumar Jayabalan</span>
+          <span>All rights reserved</span>
         </div>
-        <div class="footer-bottom">
-          <div class="credit">
-            <span>© 2026 Jayakumar Jayabalan</span>
-            <span>All rights reserved</span>
-          </div>
+        <div class="footer-links">
+          <a href="mailto:jaikumar.j14@gmail.com" class="footer-link">jaikumar.j14@gmail.com</a>
+          <a href="https://www.linkedin.com/in/jaikumarj/" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+          <a href="https://github.com/jaikumar-code" target="_blank" rel="noopener" class="footer-link">GitHub</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="scripts.js"></script>
+  <script type="module" src="assets/scripts.js"></script>
 </body>
 </html>
